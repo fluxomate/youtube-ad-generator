@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:fal.ai)",
+      "Bash(NEXT_PUBLIC_SUPABASE_URL=https://placeholder.supabase.co NEXT_PUBLIC_SUPABASE_ANON_KEY=placeholder SUPABASE_SERVICE_ROLE_KEY=placeholder ANTHROPIC_API_KEY=placeholder FAL_KEY=placeholder NEXT_PUBLIC_APP_URL=http://localhost:3000 npx next build)",
+      "Bash(node --env-file=.env.local -e ' *)",
+      "PowerShell($conns = Get-NetTCPConnection -LocalPort 3000 -State Listen -ErrorAction SilentlyContinue; if \\($conns\\) { $conns | ForEach-Object { Write-Output \\(\"Killing PID \" + $_.OwningProcess\\); Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue } } else { Write-Output \"Port 3000 is free\" })"
+    ]
+  }
+}
