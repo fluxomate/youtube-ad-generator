@@ -1,4 +1,5 @@
 # Ad Generator
+Youtube Guide -> https://youtu.be/tSSQJlpHHqo?si=sCby2FDIWU7q_IjH
 
 Internal tool for generating image ads at scale across multiple clients. Each client has a brand profile + persistent memory; the tool enhances briefs with brand context, generates with Nano Banana via fal.ai, lets you iterate conversationally, and fans the approved version out to four ad aspect ratios.
 
